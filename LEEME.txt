@@ -1,0 +1,11 @@
+ACOMPAÑAMIENTO AT - prototipo PWA
+1. Descomprimir el ZIP en una carpeta.
+2. Para probar en Windows, abrir una terminal en esa carpeta y ejecutar: python -m http.server 8000
+3. Abrir http://localhost:8000 en Edge o Chrome; usar el menú del navegador para instalar la aplicación.
+4. Para usarla desde otros equipos, publicarla en un alojamiento HTTPS. No publicar datos reales sin implementar autenticación, cifrado, permisos, respaldos seguros y controles de privacidad.
+5. Los datos se guardan en localStorage del navegador, no se sincronizan entre dispositivos. Exportar periódicamente el respaldo JSON y protegerlo.
+6. CUD: selección/visualización PDF/JPG/PNG y transcripción manual; NO incluye OCR.
+7. Word: se exporta formato .doc compatible con Word, NO DOCX nativo. PDF: opción Imprimir > Guardar como PDF.
+8. Vídeos: búsquedas abiertas en YouTube, sin validación automática.
+9. Estadísticas: descriptivas, no medidas clínicas validadas.
+10. Esta versión es un prototipo local para evaluación con datos ficticios, no una historia clínica segura de producción.
